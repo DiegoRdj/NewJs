@@ -4,7 +4,7 @@ function Pessoa(nome, sobrenome) {
     // this.nomeCompleto = () => "ORIGINAL "+ this.nome + ' ' + this.sobrenome
 }
 
-Pessoa.prototype.nomeCompleto = function () {
+Pessoa.prototype.nomeCompleto                                          = function () {
     return this.nome + ' ' + this.sobrenome;
 } //todos ligados a PESSOA, vao ter o "EAE" do protype
 

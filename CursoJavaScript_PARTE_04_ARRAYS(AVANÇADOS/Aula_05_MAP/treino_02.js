@@ -16,6 +16,6 @@ console.log(idade);
 const comIds = pessoas.map(function (obj, indice) {
     const newObj = {... obj}
     newObj.id = indice;
-    return newObj
+    return newObj   
 })
 console.log(comIds);
